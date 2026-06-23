@@ -16,6 +16,7 @@ public class App {
         System.out.println("=================================");
         System.out.println("  All operations completed!     ");
         System.out.println("=================================");
-        // Testing CI/CD pipeline trigger
+        // Testing CI/CD pipeline triggergit add .
+        //addednew changes
     }
 }
